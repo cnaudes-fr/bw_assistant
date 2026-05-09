@@ -1,0 +1,88 @@
+# ============================================================
+# BW Agent — SAP Connection Configuration
+# ============================================================
+# Three connection modes are supported (enable one or more):
+#   rfc    → pyrfc (direct RFC connection, fastest, requires SAP NW RFC lib)
+#   odata  → HTTP OData/REST (SAP Gateway or BTP)
+#   btp    → SAP BTP / Cloud Foundry (OAuth2 + OData)
+#
+# The agent tries connections in this priority order:
+#   1. custom_connector (ZBC_BW_CONN_* FMs if installed)
+#   2. rfc (direct RFC_READ_TABLE)
+#   3. odata
+#   4. btp
+# ============================================================
+
+sap:
+
+  # ----------------------------------------------------------
+  # RFC connection (pyrfc)
+  # ----------------------------------------------------------
+  rfc:
+    enabled: true
+    ashost: "your-bw-host.domain.com"   # Application server hostname
+    sysnr: "00"                          # System number (2 digits)
+    client: "100"                        # SAP client
+    user: "RFC_USER"
+    passwd: "your-password"              # Prefer env var: SAP_RFC_PASSWD
+    lang: "EN"
+    # Load balancing (comment ashost/sysnr above if using):
+    # mshost: "your-message-server.domain.com"
+    # msserv: "3600"
+    # sysid: "BWP"
+    # group: "PUBLIC"
+
+  # ----------------------------------------------------------
+  # OData / REST  (SAP Gateway or BTP OData services)
+  # ----------------------------------------------------------
+  odata:
+    enabled: false
+    base_url: "https://your-bw-host.domain.com:8443"  # e.g. https://host:port
+    client: "100"
+    user: "RFC_USER"
+    passwd: "your-password"              # Prefer env var: SAP_ODATA_PASSWD
+    verify_ssl: true
+    # SAP standard BW OData service paths
+    services:
+      metadata: "/sap/opu/odata/SAP/BW_CATALOG_SRV"
+      infoproviders: "/sap/opu/odata/SAP/BW_INFO_SRV"
+
+  # ----------------------------------------------------------
+  # SAP BTP (OAuth2 + OData)
+  # ----------------------------------------------------------
+  btp:
+    enabled: false
+    token_url: "https://your-subaccount.authentication.eu10.hana.ondemand.com/oauth/token"
+    client_id: "your-client-id"         # Prefer env var: SAP_BTP_CLIENT_ID
+    client_secret: "your-secret"        # Prefer env var: SAP_BTP_CLIENT_SECRET
+    base_url: "https://your-service.cfapps.eu10.hana.ondemand.com"
+    verify_ssl: true
+    services:
+      metadata: "/sap/opu/odata/SAP/BW_CATALOG_SRV"
+
+  # ----------------------------------------------------------
+  # Custom ABAP connector (ZBC_BW_CONN_* function group)
+  # Installed on the BW system from the Cartography project
+  # ----------------------------------------------------------
+  custom_connector:
+    enabled: true          # Set false if FMs not installed on target system
+
+# ============================================================
+# Agent behaviour
+# ============================================================
+agent:
+  # Default language for BW text/description lookups
+  language: "E"
+  # Default max rows returned per table query
+  default_max_rows: 500
+  # Claude model to use
+  model: "claude-opus-4-6"
+  # Max tokens for Claude responses
+  max_tokens: 16000
+
+# ============================================================
+# Logging
+# ============================================================
+logging:
+  level: "INFO"            # DEBUG | INFO | WARNING | ERROR
+  file: "./logs/bw_agent.log"

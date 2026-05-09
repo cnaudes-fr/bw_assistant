@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Config avec credentials
+bw_cartography/config/config.yaml
+
+# Logs et outputs
+logs/
+output/
+*.duckdb
+*.parquet
+
+# IDE
+.DS_Store

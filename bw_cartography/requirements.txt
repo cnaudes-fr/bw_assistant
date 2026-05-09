@@ -1,0 +1,16 @@
+# SAP RFC connector (Python Connector for SAP NetWeaver RFC Library)
+# Install guide: https://github.com/SAP/PyRFC
+pyrfc>=3.3.1
+
+# Direct HANA DB connection (optional — needed only for enable_hana_scan + BLOB fields)
+# Install guide: https://pypi.org/project/hdbcli/
+hdbcli>=2.19.0
+
+# Configuration file parsing
+PyYAML>=6.0.1
+
+# Data processing (used by output layer)
+pandas>=2.2.0
+
+# Optional: Parquet output
+pyarrow>=16.0.0

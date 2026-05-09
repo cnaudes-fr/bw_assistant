@@ -1,0 +1,237 @@
+
+**** Log file opened at 2026-05-08 14:25:17.002619 UTC+02:00 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/cyrilnaudes/Projets/03 - AOSIS/01 - Cartography BW/bw_cartography
+Program                   : Python
+Process ID                : 54674
+User                      : cyrilnaudes
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.3.0
+Hostname                  : mac.home
+IP address                : 192.168.1.16
+IPv6 address              : 2a01:cb19:1e3:3000:942a:51ec:c1c4:f1d7
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-05-08 14:25:17.002683 [8789946624] >> Info entry
+	Did not find config file /Users/cyrilnaudes/Projets/03 - AOSIS/01 - Cartography BW/bw_cartography/sapnwrfc.ini.
+2026-05-08 14:25:17.749492 [8789946624] >> Error entry
+	[Handle: 47828615168	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'bw4hana872.aosis.net' unknown
+TIME        Fri May  8 14:25:17 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      /bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-05-08 14:29:25.812951 UTC+02:00 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/cyrilnaudes/Projets/03 - AOSIS/01 - Cartography BW/bw_cartography
+Program                   : Python
+Process ID                : 55504
+User                      : cyrilnaudes
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.3.0
+Hostname                  : mac.home
+IP address                : 192.168.1.16
+IPv6 address              : 2a01:cb19:1e3:3000:942a:51ec:c1c4:f1d7
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-05-08 14:29:25.811948 [8789946624] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 8789946624] ------------------ C-STACK ----------------------
+[Thr 8789946624] ------------------ c-stack end ------------------
+
+2026-05-08 14:29:25.815555 [8789946624] >> Error entry
+	[Handle: 47695560704	ConvID: 06427531	Target: bw4hana972.aosis.net	SysID: BI2	SysNr: 01	User: TECHAOCON	Client: 200	Language: E	Codepage: 4103]
+	RfcSystemException: Key: RFC_NO_AUTHORITY, Code: RFC_ABAP_RUNTIME_FAILURE, Message: No RFC authorization for function module RFC_GET_FUNCTION_INTERFACE.
+
+**** Log file opened at 2026-05-08 14:31:00.570858 UTC+02:00 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/cyrilnaudes/Projets/03 - AOSIS/01 - Cartography BW/bw_cartography
+Program                   : Python
+Process ID                : 55907
+User                      : cyrilnaudes
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.3.0
+Hostname                  : mac.home
+IP address                : 192.168.1.16
+IPv6 address              : 2a01:cb19:1e3:3000:49a6:d659:22ce:3161
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-05-08 14:31:00.570534 [8789946624] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 8789946624] ------------------ C-STACK ----------------------
+[Thr 8789946624] ------------------ c-stack end ------------------
+
+2026-05-08 14:31:00.574746 [8789946624] >> Error entry
+	[Handle: 34042822656	ConvID: 06525427	Target: bw4hana972.aosis.net	SysID: BI2	SysNr: 01	User: TECHAOCON	Client: 200	Language: E	Codepage: 4103]
+	RfcSystemException: Key: RFC_NO_AUTHORITY, Code: RFC_ABAP_RUNTIME_FAILURE, Message: No RFC authorization for function module RFC_GET_FUNCTION_INTERFACE.
+
+**** Log file opened at 2026-05-08 14:33:37.796059 UTC+02:00 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/cyrilnaudes/Projets/03 - AOSIS/01 - Cartography BW/bw_cartography
+Program                   : Python
+Process ID                : 56243
+User                      : cyrilnaudes
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.3.0
+Hostname                  : mac.home
+IP address                : 192.168.1.16
+IPv6 address              : 2a01:cb19:1e3:3000:942a:51ec:c1c4:f1d7
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-05-08 14:33:37.795287 [8789946624] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 8789946624] ------------------ C-STACK ----------------------
+[Thr 8789946624] ------------------ c-stack end ------------------
+
+2026-05-08 14:33:37.797865 [8789946624] >> Error entry
+	[Handle: 34977284096	ConvID: 06689481	Target: bw4hana972.aosis.net	SysID: BI2	SysNr: 01	User: TECHAOCON	Client: 200	Language: E	Codepage: 4103]
+	RfcSystemException: Key: RFC_NO_AUTHORITY, Code: RFC_ABAP_RUNTIME_FAILURE, Message: No RFC authorization for function module DDIF_FIELDINFO_GET.
+2026-05-08 14:33:37.797960 [8789946624] >> Error entry
+	[Handle: 34977284096	ConvID: 06689481	Target: bw4hana972.aosis.net	SysID: BI2	SysNr: 01	User: TECHAOCON	Client: 200	Language: E	Codepage: 4103]
+	An exception occurred during DDIC query for parameter ZAOSIS_TT_MSG [RFC_NO_AUTHORITY:No RFC authorization for function module DDIF_FIELDINFO_GET.]
+
+**** Log file opened at 2026-05-08 14:35:00.945998 UTC+02:00 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/cyrilnaudes/Projets/03 - AOSIS/01 - Cartography BW/bw_cartography
+Program                   : Python
+Process ID                : 56543
+User                      : cyrilnaudes
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.3.0
+Hostname                  : mac.home
+IP address                : 192.168.1.16
+IPv6 address              : 2a01:cb19:1e3:3000:942a:51ec:c1c4:f1d7
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-05-08 14:35:00.945432 [8789946624] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 8789946624] ------------------ C-STACK ----------------------
+[Thr 8789946624] ------------------ c-stack end ------------------
+
+2026-05-08 14:35:00.948927 [8789946624] >> Error entry
+	[Handle: 48097091584	ConvID: 06776711	Target: bw4hana972.aosis.net	SysID: BI2	SysNr: 01	User: TECHAOCON	Client: 200	Language: E	Codepage: 4103]
+	RfcSystemException: Key: RFC_NO_AUTHORITY, Code: RFC_ABAP_RUNTIME_FAILURE, Message: No RFC authorization for function module DDIF_FIELDINFO_GET.
+2026-05-08 14:35:00.949106 [8789946624] >> Error entry
+	[Handle: 48097091584	ConvID: 06776711	Target: bw4hana972.aosis.net	SysID: BI2	SysNr: 01	User: TECHAOCON	Client: 200	Language: E	Codepage: 4103]
+	An exception occurred during DDIC query for parameter ZAOSIS_TT_MSG [RFC_NO_AUTHORITY:No RFC authorization for function module DDIF_FIELDINFO_GET.]
+
+**** Log file opened at 2026-05-08 15:31:24.660648 UTC+02:00 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/cyrilnaudes/Projets/03 - AOSIS/01 - Cartography BW/bw_cartography
+Program                   : Python
+Process ID                : 58945
+User                      : cyrilnaudes
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.3.0
+Hostname                  : mac.home
+IP address                : 192.168.1.16
+IPv6 address              : 2a01:cb19:1e3:3000:942a:51ec:c1c4:f1d7
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-05-08 15:31:24.660092 [8789946624] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 8789946624] ------------------ C-STACK ----------------------
+[Thr 8789946624] ------------------ c-stack end ------------------
+
+2026-05-08 15:31:24.662363 [8789946624] >> Error entry
+	[Handle: 42497212416	ConvID: 10287423	Target: bw4hana972.aosis.net	SysID: BI2	SysNr: 01	User: TECHAOCON	Client: 200	Language: E	Codepage: 4103]
+	RfcSystemException: Key: RFC_NO_AUTHORITY, Code: RFC_ABAP_RUNTIME_FAILURE, Message: No RFC authorization for function module DDIF_FIELDINFO_GET.
+2026-05-08 15:31:24.662425 [8789946624] >> Error entry
+	[Handle: 42497212416	ConvID: 10287423	Target: bw4hana972.aosis.net	SysID: BI2	SysNr: 01	User: TECHAOCON	Client: 200	Language: E	Codepage: 4103]
+	An exception occurred during DDIC query for parameter ZAOSIS_TT_MSG [RFC_NO_AUTHORITY:No RFC authorization for function module DDIF_FIELDINFO_GET.]
+
+**** Log file opened at 2026-05-08 15:45:29.000226 UTC+02:00 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/cyrilnaudes/Projets/03 - AOSIS/01 - Cartography BW/bw_cartography
+Program                   : Python
+Process ID                : 59634
+User                      : cyrilnaudes
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.3.0
+Hostname                  : mac.home
+IP address                : 192.168.1.16
+IPv6 address              : 2a01:cb19:1e3:3000:942a:51ec:c1c4:f1d7
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-05-08 15:45:28.999666 [8789946624] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 8789946624] ------------------ C-STACK ----------------------
+[Thr 8789946624] ------------------ c-stack end ------------------
+
+2026-05-08 15:45:29.002455 [8789946624] >> Error entry
+	[Handle: 37192843264	ConvID: 11159676	Target: bw4hana972.aosis.net	SysID: BI2	SysNr: 01	User: TECHAOCON	Client: 200	Language: E	Codepage: 4103]
+	RfcSystemException: Key: RFC_NO_AUTHORITY, Code: RFC_ABAP_RUNTIME_FAILURE, Message: No RFC authorization for function module DDIF_FIELDINFO_GET.
+2026-05-08 15:45:29.002522 [8789946624] >> Error entry
+	[Handle: 37192843264	ConvID: 11159676	Target: bw4hana972.aosis.net	SysID: BI2	SysNr: 01	User: TECHAOCON	Client: 200	Language: E	Codepage: 4103]
+	An exception occurred during DDIC query for parameter ZAOSIS_TT_MSG [RFC_NO_AUTHORITY:No RFC authorization for function module DDIF_FIELDINFO_GET.]
+
+**** Log file opened at 2026-05-08 15:46:08.741527 UTC+02:00 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/cyrilnaudes/Projets/03 - AOSIS/01 - Cartography BW/bw_cartography
+Program                   : Python
+Process ID                : 59892
+User                      : cyrilnaudes
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.3.0
+Hostname                  : mac.home
+IP address                : 192.168.1.16
+IPv6 address              : 2a01:cb19:1e3:3000:49a6:d659:22ce:3161
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-05-08 15:46:08.741109 [8789946624] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 8789946624] ------------------ C-STACK ----------------------
+[Thr 8789946624] ------------------ c-stack end ------------------
+
+2026-05-08 15:46:08.743508 [8789946624] >> Error entry
+	[Handle: 4389954320	ConvID: 11200391	Target: bw4hana972.aosis.net	SysID: BI2	SysNr: 01	User: TECHAOCON	Client: 200	Language: E	Codepage: 4103]
+	RfcSystemException: Key: RFC_NO_AUTHORITY, Code: RFC_ABAP_RUNTIME_FAILURE, Message: No RFC authorization for function module ZAOSAPCON_PING.

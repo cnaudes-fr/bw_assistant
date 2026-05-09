@@ -1,0 +1,10 @@
+# Core
+anthropic>=0.40.0
+pyyaml>=6.0
+
+# HTTP (OData + BTP)
+requests>=2.31.0
+
+# SAP RFC connector (optional — requires SAP NetWeaver RFC SDK installed separately)
+# See: https://github.com/SAP/PyRFC
+# pyrfc>=2.8.0
